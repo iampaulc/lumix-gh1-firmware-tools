@@ -1,6 +1,6 @@
 # Panasonic Lumix DMC-GH1 - Full Firmware Reverse Engineering, Decompilation & Modding Toolkit
 
-Complete reverse engineering and full **Ghidra MN103S C decompilation (4,694 functions / 180,848 lines of C)** for the **Panasonic Lumix DMC-GH1** (v1.32, MN103S / AM33, uITRON RTOS), powered by our universal **[lumix-upd-toolkit](https://github.com/iampaulc/lumix-upd-toolkit)** (`lumix_fw_tool.mjs`).
+Complete reverse engineering and full **Ghidra MN103S C decompilation (4,694 functions / 180,848 lines of C)** for the **Panasonic Lumix DMC-GH1** (v1.32, MN103S / AM33, uITRON RTOS), powered by our universal **[open-camera-firmware](https://github.com/iampaulc/open-camera-firmware)** (`lumix_fw_tool.mjs`).
 
 ## Highlights
 
@@ -18,7 +18,7 @@ Complete reverse engineering and full **Ghidra MN103S C decompilation (4,694 fun
 
 | Path | Description |
 | :--- | :--- |
-| `lumix_fw_tool.mjs` | Universal zero-dependency CLI ([lumix-upd-toolkit](https://github.com/iampaulc/lumix-upd-toolkit)) |
+| `lumix_fw_tool.mjs` | Universal zero-dependency CLI ([open-camera-firmware](https://github.com/iampaulc/open-camera-firmware)) |
 | `decompiled/gh1_program_all.c` | Full Ghidra 12.2 C decompilation of `GH1__132_DECRYPTED.bin` (`@0x40000000`) |
 | `decompiled/functions_index.txt` | Address, size, and name index of all discovered functions |
 | `GH1__132.bin` | Official v1.32 firmware image |
